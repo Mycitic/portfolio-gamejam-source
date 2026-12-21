@@ -5,7 +5,7 @@ NO AI WRITTEN CODE
 
 slaughterfactory gameplay showcase: https://vimeo.com/1256929886?share=copy&fl=sv&fe=ci
 
-patient zero gameplay showcase: 
+patient zero gameplay showcase: https://vimeo.com/1256929888?share=copy&fl=sv&fe=ci
 
-grapple course gameplay showcase:
+grapple course gameplay showcase: https://vimeo.com/1256929887?share=copy&fl=sv&fe=ci
 
