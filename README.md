@@ -9,6 +9,8 @@ this is mostly a show of what i can accomplish under tight deadlines.
 
 thank you for reviewing this, i love showing people my work even if it isnt the best. 
 
+teammate helped me put this portfolio together
+
 slaughterfactory gameplay showcase: https://vimeo.com/1256929886?share=copy&fl=sv&fe=ci
 
 patient zero gameplay showcase: https://vimeo.com/1256929888?share=copy&fl=sv&fe=ci
