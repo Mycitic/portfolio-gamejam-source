@@ -4,7 +4,9 @@ This means you may see some conversations in comments or edits/parts that don't 
 NO AI WRITTEN CODE
 
 all the code written in this may have poor documentation
+
 this is mostly a show of what i can accomplish under tight deadlines. 
+
 thank you for reviewing this, i love showing people my work even if it isnt the best. 
 
 slaughterfactory gameplay showcase: https://vimeo.com/1256929886?share=copy&fl=sv&fe=ci
